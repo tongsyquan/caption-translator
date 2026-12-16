@@ -19,7 +19,8 @@ FILES=(manifest.json panel.html app.js LICENSE NOTICE)
 OUT="${TMPDIR:-/tmp}/caption-translator-release"
 ZIP="$OUT/caption-translator-$TAG.zip"
 NOTES="$OUT/notes-$TAG.md"
-OWNER="nhim411"
+OWNER="tongsyquan"
+REPO="$OWNER/caption-translator"
 
 check_gh() {
   gh auth status 2>&1 | grep -A1 "$OWNER" | grep -q "Active account: true" || die "gh chưa active tài khoản $OWNER (gh auth switch -u $OWNER)"
@@ -68,7 +69,7 @@ publish() {
   verify_zip
   check_gh
   git push -q origin main "$TAG"
-  gh release create "$TAG" "$ZIP" "$ZIP.sig" -t "$TAG" -F "$NOTES" --latest
+  gh release create "$TAG" "$ZIP" "$ZIP.sig" --repo "$REPO" -t "$TAG" -F "$NOTES" --latest
 }
 
 if [[ "$MODE" == "--publish" ]]; then publish; else prepare; fi

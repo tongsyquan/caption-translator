@@ -2,7 +2,7 @@
   Caption Translator - install / update script (Windows, no admin needed).
 
   Install (PowerShell):
-    irm https://raw.githubusercontent.com/nhim411/caption-translator/main/scripts/install.ps1 | iex
+    irm https://raw.githubusercontent.com/tongsyquan/caption-translator/main/scripts/install.ps1 | iex
 
   What it does:
     1. Downloads the latest GitHub release zip and checks it twice: the SHA-256 digest GitHub publishes, and an
@@ -24,10 +24,10 @@ param(
 )
 
 $ErrorActionPreference = 'Stop'
-$Repo = 'nhim411/caption-translator'
+$Repo = 'tongsyquan/caption-translator'
 $TaskName = 'CaptionTranslatorUpdate'
 # ECDSA P-256 public key (CNG EccPublicBlob) of the release signing key; see scripts/sign-release.ps1.
-$ReleasePublicKey = 'RUNTMSAAAAA2ZD/m+dtQytMo/CHsLJlfxV47sl4xlMCPeUk8wPoTlc1LERoQfNYVrKirZ/H0PNgaVAOUQdjNt7S3sG9yYR1U'
+$ReleasePublicKey = 'RUNTMSAAAAB12M5oWbM3crAJwifqqCv2fEk/EtKwudv3bOr9gvHYJdxppVinWKf9VwPXSgYbCzery1Pj8fPx296DwFeKuoeN'
 $ExtDir = Join-Path $Root 'extension'
 $BackupDir = Join-Path $Root 'extension.bak'
 $Updater = Join-Path $Root 'update.ps1'

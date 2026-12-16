@@ -25083,7 +25083,7 @@ html.js .reveal.in{opacity:1;transform:none}
     return `Transcript — ${_fmtDate(startedAt)} (${langName(langCode)})`;
   }
   // <update-core>
-  var UPDATE_REPO = "nhim411/caption-translator";
+  var UPDATE_REPO = "tongsyquan/caption-translator";
   var UPDATE_API = "https://api.github.com/repos/" + UPDATE_REPO + "/releases/latest";
   var UPDATE_INSTALL_CMD = "irm https://raw.githubusercontent.com/" + UPDATE_REPO + "/main/scripts/install.ps1 | iex";
   var UPDATE_CHECK_MS = 12 * 36e5;

@@ -37,5 +37,5 @@ assert.equal(core.updateState({ running: '0.11.0', disk: '0.12.0', dismissed: '0
 assert.equal(core.updateState({ running: '0.11.0', disk: null, latest: null }), null);
 assert.equal(core.updateState({ running: '0.12.0', latest: '0.11.0' }), null);
 
-assert.match(core.UPDATE_INSTALL_CMD, /^irm https:\/\/raw\.githubusercontent\.com\/nhim411\/caption-translator\/main\/scripts\/install\.ps1 \| iex$/);
+assert.match(core.UPDATE_INSTALL_CMD, /^irm https:\/\/raw\.githubusercontent\.com\/tongsyquan\/caption-translator\/main\/scripts\/install\.ps1 \| iex$/);
 console.log('update-core: all assertions passed');
